@@ -27,9 +27,3 @@ We welcome contributions! Please see the [Contributing Guidelines](link-to-contr
 ## License
 
 SRAT is open source and available under the [MIT License](link-to-license).
-
----
-
-You can copy and paste this content into your new wiki page, updating the placeholder links as you create additional documentation.
-
-Would you like help drafting additional pages, such as installation instructions or a configuration guide?
